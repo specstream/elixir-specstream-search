@@ -1,0 +1,6 @@
+.env
+/_build/
+/deps/
+/cover/
+erl_crash.dump
+*.ez
